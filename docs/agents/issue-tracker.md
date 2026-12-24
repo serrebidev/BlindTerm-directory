@@ -1,6 +1,6 @@
 # Issue tracker: Forgejo
 
-Issues and specs for this repo live as issues on the self-hosted Forgejo at `https://git.serrebiradio.com/serrebi/BlindTerm-directory`. Use the `tea` CLI (login `serrebiradio`) for all operations. `gh` does not work here: GitHub is not the tracker.
+Issues about the MUD data or the refresh job belong in `serrebi/BlindTerm`, which holds the generator. Issues and specs for this repo's own documents live as issues on the self-hosted Forgejo at `https://git.serrebiradio.com/serrebi/BlindTerm-directory`. Use the `tea` CLI (login `serrebiradio`) for all operations. `gh` does not work here: GitHub is not the tracker.
 
 Pass `--repo serrebi/BlindTerm-directory` when the clone's remote does not point at Forgejo. Add `--output simple` (or `json`) to list commands; the default output is a box-drawn table.
 

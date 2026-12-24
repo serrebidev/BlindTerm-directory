@@ -2,7 +2,7 @@
 
 ### Issue tracker
 
-Issues are tracked in this repo's Forgejo Issues on git.serrebiradio.com, via the `tea` CLI. Not GitHub; `gh` does not work here. See `docs/agents/issue-tracker.md`.
+Issues about this repo's documents are tracked in its Forgejo Issues on git.serrebiradio.com, via the `tea` CLI. Not GitHub; `gh` does not work here. Issues about the MUD data or the refresh job belong in `serrebi/BlindTerm` on the same Forgejo. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

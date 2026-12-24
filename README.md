@@ -10,7 +10,7 @@ This repository holds the generated MUD directory downloaded by [BlindTerm](http
 
 The directory branch contains mud-directory.json, served to BlindTerm from https://git.serrebiradio.com/serrebi/BlindTerm-directory/raw/branch/directory/mud-directory.json. A Forgejo Actions job in BlindTerm (`.forgejo/workflows/mud-directory.yml`) rebuilds and force-pushes that branch twice an hour from MUDVerse, MUDStats, Grapevine, The Mud Connector, and GMUD. Its history is intentionally replaced on every refresh so generated data does not grow without bound.
 
-Do not edit the generated branch by hand. Source code and issue tracking belong in the main BlindTerm repository.
+Do not edit the generated branch by hand: the next refresh replaces it. Report a wrong or missing MUD, or a problem with the refresh job, in the main [BlindTerm](https://git.serrebiradio.com/serrebi/BlindTerm/issues) repository, where the source code is. Only problems with this repository's own documents belong in its own issues.
 
 ## Credits
 
